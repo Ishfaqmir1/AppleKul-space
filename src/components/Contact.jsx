@@ -10,7 +10,7 @@ const Contact = () => {
           "url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6')",
       }}
     >
-      {/* Overlay */}
+    
       <div className="absolute inset-0 bg-black/70"></div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-6">
@@ -41,13 +41,13 @@ const Contact = () => {
              <div className="mt-8">
                 <a
               href={"https://www.applekul.com/kulnet"} target="blank"
-              className=" px-5 py-3 rounded-full text-white border border-amber-600 hover:bg-white hover:text-black transition "
+              className="bg-[#db0535] px-5 py-3 rounded-full text-white border border-amber-600 hover:bg-white hover:text-black transition "
             >
              Join The Kulnet
             </a></div>
           </div>
 
-          {/* Contact Form */}
+        
           <motion.form
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}

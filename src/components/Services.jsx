@@ -77,17 +77,16 @@ const Services = () => {
               viewport={{ once: true }}
               className="relative h-80 rounded-2xl overflow-hidden group"
             >
-              {/* Background Image */}
+          
               <img
                 src={service.image}
                 alt={service.title}
                 className="absolute inset-0 h-full w-full object-cover scale-100 group-hover:scale-110 transition duration-700"
               />
 
-              {/* Dark Gradient Overlay */}
+            
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/60 to-transparent"></div>
 
-              {/* Content */}
               <div className="relative z-10 p-6 h-full flex flex-col justify-end">
                 <h3 className="text-xl font-semibold text-white mb-2">
                   {service.title}

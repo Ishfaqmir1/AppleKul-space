@@ -1,17 +1,15 @@
-{"homepage": "https://ishfaqmir1.github.io/AppleKul-space",
-
+{
   "name": "demo",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-"scripts": {
-  "dev": "vite",
-  "build": "vite build",
-  "preview": "vite preview",
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d dist"
-}
-
+  "homepage": "https://ishfaqmir1.github.io/AppleKul-space",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "framer-motion": "^12.33.0",
